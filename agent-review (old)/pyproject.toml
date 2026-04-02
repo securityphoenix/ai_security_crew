@@ -7,7 +7,7 @@ authors = ["Srajan Gupta <sgpt18@gmail.com>"]
 [tool.poetry.dependencies]
 python = ">=3.10.0,<3.12"
 crewai = "^0.11.0"
-unstructured = '==0.10.25'
+unstructured = '==0.18.18'
 pyowm = '3.3.0'
 python-dotenv = "1.0.0"
 langchain-groq = "^0.0.1"
